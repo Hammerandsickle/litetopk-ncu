@@ -1,0 +1,22 @@
+Kernel: fused_mqa_topk_fp8_prefill_kernel
+Source files with embedded contents: 35 out of 35
+candidates.cuh: 81 lines
+common.cuh: 130 lines
+deep_gemm_compat.cuh: 180 lines
+dense_scan.cuh: 289 lines
+persistent_epoch.inc: 742 lines
+persistent_kernel.cuh: 592 lines
+rescan.cuh: 350 lines
+select.cuh: 452 lines
+NCU internal replay passes: 49
+Top source-correlated long-scoreboard samples (not issued)
+barrier.h:426 69889
+persistent_epoch.inc:531 27546
+sm_20_intrinsics.hpp:151 12584
+persistent_epoch.inc:411 1320
+barrier.h:517 1137
+select.cuh:313 1117
+persistent_kernel.cuh:440 963
+persistent_epoch.inc:329 249
+persistent_epoch.inc:490 217
+persistent_epoch.inc:521 201

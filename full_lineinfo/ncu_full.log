@@ -1,0 +1,255 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 492925 (/usr/bin/python3.12)
+==WARNING== Unable to access the following 6 metrics: ctc__rx_bytes_data_user.sum, ctc__rx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__rx_bytes_data_user.sum.per_second, ctc__tx_bytes_data_user.sum, ctc__tx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__tx_bytes_data_user.sum.per_second.
+
+
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 1
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 492925
+==PROF== Connected to process 493641 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 2
+
+==WARNING== Launching the workload is taking more time than expected. If this continues to hang, terminate the profile and re-try by profiling the range of all related launches using '--replay-mode app-range'. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#replay for more details.
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 493641
+==PROF== Connected to process 495720 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 3
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 495720
+==PROF== Connected to process 496542 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 4
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 496542
+==PROF== Connected to process 497338 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 5
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 497338
+==PROF== Connected to process 498641 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 6
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 498641
+==PROF== Connected to process 500320 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 7
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 500320
+==PROF== Connected to process 501138 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 8
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 501138
+==PROF== Connected to process 502026 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 9
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 502026
+==PROF== Connected to process 502377 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 10
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 502377
+==PROF== Connected to process 502983 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 11
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 502983
+==PROF== Connected to process 504733 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 12
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 504733
+==PROF== Connected to process 505517 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 13
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 505517
+==PROF== Connected to process 506015 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 14
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 506015
+==PROF== Connected to process 506900 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 15
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 506900
+==PROF== Connected to process 507677 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 16
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 507677
+==PROF== Connected to process 509733 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 17
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 509733
+==PROF== Connected to process 510705 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 18
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 510705
+==PROF== Connected to process 511330 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 19
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 511330
+==PROF== Connected to process 511964 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 20
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 511964
+==PROF== Connected to process 512427 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 21
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 512427
+==PROF== Connected to process 514270 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 22
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 514270
+==PROF== Connected to process 514860 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 23
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 514860
+==PROF== Connected to process 515218 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 24
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 515218
+==PROF== Connected to process 516258 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 25
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 516258
+==PROF== Connected to process 517336 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 26
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 517336
+==PROF== Connected to process 518596 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 27
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 518596
+==PROF== Connected to process 519338 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 28
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 519338
+==PROF== Connected to process 519994 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 29
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 519994
+==PROF== Connected to process 520260 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 30
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 520260
+==PROF== Connected to process 521846 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 31
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 521846
+==PROF== Connected to process 522829 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 32
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 522829
+==PROF== Connected to process 523268 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 33
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 523268
+==PROF== Connected to process 524173 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 34
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 524173
+==PROF== Connected to process 524674 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 35
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 524674
+==PROF== Connected to process 527182 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 36
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 527182
+==PROF== Connected to process 528300 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 37
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 528300
+==PROF== Connected to process 528934 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 38
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 528934
+==PROF== Connected to process 529543 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 39
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 529543
+==PROF== Connected to process 530225 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 40
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 530225
+==PROF== Connected to process 531881 (/usr/bin/python3.12)
+==PROF== Profiling "fused_mqa_topk_fp8_prefill_kernel": Application replay pass 41
+device=NVIDIA H800 SM=10.3 SMs=148
+keys=130000 prefix=117000 rows=13000 topk=2048 seed=913 warmup=4
+Output count, bounds and uniqueness passed.
+==PROF== Disconnected from process 531881
+==PROF== Creating report from application replay data: 0%...............100%
+==PROF== Report: /tmp/wzt-pr60618-ncu-full.tJCYzpec/fused_kv130000_q13000_top2048_full_lineinfo.ncu-repz
